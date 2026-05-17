@@ -1,105 +1,91 @@
-# AUCTION MANAGEMENT SYSTEM
+AUCTION MANAGEMENT SYSTEM
 
-THIS IS A REAL-TIME AUCTION WEBSITE MADE USING ASP.NET WEB FORMS, C#, AND SQL SERVER.
+This is a real-time auction website made using ASP.NET Web Forms, C#, and SQL Server.
 
-USERS CAN:
-- REGISTER AND LOGIN
-- CREATE AUCTIONS
-- UPLOAD ITEM PICTURES FROM DEVICE
-- PLACE BIDS
-- VIEW AUCTIONS AND BID HISTORY
+Users can:
+- Register and login
+- Create auctions
+- Upload item pictures from device
+- Place bids
+- View auctions and bid history
 
-ADMINS CAN:
-- VERIFY AUCTION ITEMS
-- APPROVE OR REJECT LISTINGS
-- MANAGE AUCTIONS
+Admins can:
+- Verify auction items
+- Approve or reject listings
+- Manage auctions
 
 ---
 
-# HOW TO RUN THE PROJECT
+HOW TO RUN THE PROJECT
 
-## STEP 1: INSTALL REQUIRED SOFTWARE
-
-INSTALL:
-- VISUAL STUDIO
-- SQL SERVER
-- SQL SERVER MANAGEMENT STUDIO (SSMS)
+Step 1: Install Required Software
+Install:
+- Visual Studio
+- SQL Server
+- SQL Server Management Studio (SSMS)
 - IIS
 
-# STEP 2: CREATE DATABASE
+Step 2: Create Database
+1. Open SSMS.
+2. Run: CREATE DATABASE AuctionDB;
+3. Run all SQL files used in the project.
 
-1. OPEN SSMS.
+Step 3: Configure Connection String
+Open web.config. Find the connection string section and replace it with your SQL Server details.
 
-CREATE DATABASE AUCTIONDB;
+Example:
+<connectionStrings>
+    <add name="AuctionDBConnectionString" 
+         connectionString="Data Source=.;Initial Catalog=AuctionDB;Integrated Security=True" 
+         providerName="System.Data.SqlClient"/>
+</connectionStrings>
 
-2. RUN ALL SQL FILES USED IN THE PROJECT.
+Step 4: Open Project
+1. Open Visual Studio.
+2. Open the project solution.
+3. Build the project.
 
-# STEP 3: CONFIGURE CONNECTION STRING
+Step 5: Enable IIS
+1. Open Control Panel.
+2. Open "Turn Windows features on or off".
+3. Enable:
+   - Internet Information Services
+   - IIS Management Console
+   - ASP.NET
 
-OPEN WEB.CONFIG.
+Step 6: Publish the Project
+1. Select "Folder".
+2. Choose a folder.
+3. Click Publish.
 
-FIND THE CONNECTION STRING SECTION AND REPLACE IT WITH YOUR SQL SERVER DETAILS.
+Step 7: Add Website in IIS
+1. Open IIS Manager.
+2. Right click "Sites".
+3. Click "Add Website".
+Fill:
+- Site Name: AuctionSystem
+- Physical Path: Your published folder
+- Port: 8080
 
-EXAMPLE:
+Step 8: Open Website
+http://localhost:8080
 
-<CONNECTIONSTRINGS>
-    <ADD NAME="AUCTIONDBCONNECTIONSTRING"
-         CONNECTIONSTRING="DATA SOURCE=.;INITIAL CATALOG=AUCTIONDB;INTEGRATED SECURITY=TRUE"
-         PROVIDERNAME="SYSTEM.DATA.SQLCLIENT"/>
-</CONNECTIONSTRINGS>
+---
 
-# STEP 4: OPEN PROJECT
+MAIN FEATURES
+- Real-time bidding
+- Admin verification system
+- Image upload from device
+- Auction timer
+- Bid history
+- User profiles
+- Session-based login
 
-1. OPEN VISUAL STUDIO.
-2. OPEN THE PROJECT SOLUTION.
-3. BUILD THE PROJECT.
-
-# STEP 5: ENABLE IIS
-
-1. OPEN CONTROL PANEL.
-2. OPEN "TURN WINDOWS FEATURES ON OR OFF".
-3. ENABLE:
-- INTERNET INFORMATION SERVICES
-- IIS MANAGEMENT CONSOLE
-- ASP.NET
-
-# STEP 6: PUBLISH THE PROJECT
-
-1. SELECT "FOLDER".
-2. CHOOSE A FOLDER.
-3. CLICK PUBLISH.
-
-# STEP 7: ADD WEBSITE IN IIS
-
-1. OPEN IIS MANAGER.
-2. RIGHT CLICK "SITES".
-3. CLICK "ADD WEBSITE".
-
-FILL:
-- SITE NAME: AUCTIONSYSTEM
-- PHYSICAL PATH: YOUR PUBLISHED FOLDER
-- PORT: 8080
-
-# STEP 8: OPEN WEBSITE
-
-HTTP://LOCALHOST:8080
-
-# MAIN FEATURES
-
-- REAL-TIME BIDDING
-- ADMIN VERIFICATION SYSTEM
-- IMAGE UPLOAD FROM DEVICE
-- AUCTION TIMER
-- BID HISTORY
-- USER PROFILES
-- SESSION-BASED LOGIN
-
-# TECHNOLOGIES USED
-
-- ASP.NET WEB FORMS
+TECHNOLOGIES USED
+- ASP.NET Web Forms
 - C#
-- SQL SERVER
+- SQL Server
 - ADO.NET
 - HTML/CSS
-- JAVASCRIPT
+- JavaScript
 - IIS

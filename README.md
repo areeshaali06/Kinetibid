@@ -1,3 +1,4 @@
+Kinetibid
 AUCTION MANAGEMENT SYSTEM
 
 This is a real-time auction website made using ASP.NET Web Forms, C#, and SQL Server.

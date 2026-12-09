@@ -90,3 +90,6 @@ TECHNOLOGIES USED
 - HTML/CSS
 - JavaScript
 - IIS
+
+
+This repository is source-available for portfolio and review purposes only. All rights reserved—do not copy, deploy, or reuse without written permission.
